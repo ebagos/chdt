@@ -1,0 +1,22 @@
+{
+  "filePath": ".spec-workflow/specs/duplicate-file-cleaner/design.md",
+  "currentVersion": 2,
+  "snapshots": [
+    {
+      "version": 1,
+      "filename": "snapshot-001.json",
+      "timestamp": "2025-10-19T07:37:18.054Z",
+      "trigger": "initial",
+      "approvalId": "approval_1760859438048_qntz7gbrt",
+      "approvalTitle": "Design document approval"
+    },
+    {
+      "version": 2,
+      "filename": "snapshot-002.json",
+      "timestamp": "2025-10-19T07:38:08.656Z",
+      "trigger": "approved",
+      "approvalId": "approval_1760859438048_qntz7gbrt",
+      "approvalTitle": "Design document approval"
+    }
+  ]
+}

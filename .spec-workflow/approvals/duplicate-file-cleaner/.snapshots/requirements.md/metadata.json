@@ -1,0 +1,22 @@
+{
+  "filePath": ".spec-workflow/specs/duplicate-file-cleaner/requirements.md",
+  "currentVersion": 2,
+  "snapshots": [
+    {
+      "version": 1,
+      "filename": "snapshot-001.json",
+      "timestamp": "2025-10-19T07:32:03.994Z",
+      "trigger": "initial",
+      "approvalId": "approval_1760859123989_3yjpydij7",
+      "approvalTitle": "Requirements document approval"
+    },
+    {
+      "version": 2,
+      "filename": "snapshot-002.json",
+      "timestamp": "2025-10-19T07:34:47.014Z",
+      "trigger": "approved",
+      "approvalId": "approval_1760859123989_3yjpydij7",
+      "approvalTitle": "Requirements document approval"
+    }
+  ]
+}
